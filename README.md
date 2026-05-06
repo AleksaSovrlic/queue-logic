@@ -2,8 +2,8 @@
 
 QueueLogic is a TypeScript case study that models incoming service requests, scores them deterministically, and explains each priority decision through tested domain logic and a clear React dashboard.
 
-**Live Demo:** Pending Vercel deployment  
-**GitHub:** Pending repository creation
+**Live Demo:** https://queue-logic.vercel.app/  
+**GitHub:** https://github.com/AleksaSovrlic/queue-logic
 
 ## Proof of work
 
