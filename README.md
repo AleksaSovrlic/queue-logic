@@ -1,13 +1,13 @@
-# CareOps Queue
+# QueueLogic
 
-Turning messy service requests into explainable priorities with deterministic TypeScript logic, tested edge cases, and a clear React dashboard.
+QueueLogic is a TypeScript case study that models incoming service requests, scores them deterministically, and explains each priority decision through tested domain logic and a clear React dashboard.
 
 **Live Demo:** Pending Vercel deployment  
-**GitHub:** Current repository
+**GitHub:** Pending repository creation
 
 ## Proof of work
 
-CareOps Queue is not a dashboard with filters as the main point. The dashboard is the review surface for a smaller engineering case study: model ambiguous incoming requests, score them with deterministic rules, explain each score, test the edge cases, and document the trade-offs.
+QueueLogic is not a dashboard with filters as the main point. The dashboard is the review surface for a smaller engineering case study: model ambiguous incoming requests, score them with deterministic rules, explain each score, test the edge cases, and document the trade-offs.
 
 The project is intentionally small so the important engineering choices are easy to inspect:
 
@@ -49,7 +49,7 @@ npm run build
 
 ## What this is
 
-CareOps Queue is a static portfolio case study for service operations. It uses synthetic request data and a deterministic priority engine to calculate:
+QueueLogic is a static portfolio case study for service operations. It uses synthetic request data and a deterministic priority engine to calculate:
 
 - score,
 - priority level,

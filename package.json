@@ -1,5 +1,5 @@
 {
-  "name": "careops-queue",
+  "name": "queue-logic",
   "version": "0.1.0",
   "private": true,
   "type": "module",

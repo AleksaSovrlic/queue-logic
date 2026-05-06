@@ -60,7 +60,7 @@ export function Dashboard() {
           <div className="absolute right-0 top-0 hidden h-52 w-52 rounded-full bg-accent/10 blur-3xl md:block" />
           <div className="relative flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.12em] text-accent">CareOps Queue</p>
+              <p className="text-sm font-bold uppercase tracking-[0.12em] text-accent">QUEUELOGIC</p>
               <h1 className="mt-3 max-w-4xl text-4xl font-semibold leading-tight text-ink md:text-5xl">
               Turning messy service requests into explainable priorities.
               </h1>
