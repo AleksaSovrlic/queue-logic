@@ -5,7 +5,7 @@ QueueLogic is a TypeScript case study that models incoming service requests, sco
 **Live Demo:** https://queue-logic.vercel.app/  
 **GitHub:** https://github.com/AleksaSovrlic/queue-logic
 
-## Proof of work
+## Engineering focus
 
 QueueLogic is not a dashboard with filters as the main point. The dashboard is the review surface for a smaller engineering case study: model ambiguous incoming requests, score them with deterministic rules, explain each score, test the edge cases, and document the trade-offs.
 
@@ -19,7 +19,7 @@ The project is intentionally small so the important engineering choices are easy
 - UI interaction coverage in `src/components/Dashboard.test.tsx`,
 - static mock data only, with no backend or external services.
 
-## Reviewer quick start
+## Quick start
 
 Start with these files:
 
@@ -49,7 +49,7 @@ npm run build
 
 ## What this is
 
-QueueLogic is a static portfolio case study for service operations. It uses synthetic request data and a deterministic priority engine to calculate:
+QueueLogic is a focused engineering case study for service operations. It uses synthetic request data and a deterministic priority engine to calculate:
 
 - score,
 - priority level,
@@ -172,7 +172,6 @@ Tests avoid snapshots and implementation-detail assertions.
 - Add a small accessibility checklist covering keyboard flow and contrast.
 - Add optional synthetic CSV import/export for reviewer-created fixtures.
 - Add component tests for reset-filter behavior and selected-state fallback.
-- Deploy the static Vite build to Vercel after repository creation.
 
 ## AI-assisted workflow note
 
